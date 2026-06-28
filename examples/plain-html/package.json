@@ -7,6 +7,6 @@
     "test": "testem ci"
   },
   "devDependencies": {
-    "testem": "^2.0.0"
+    "testem": "^3.20.1"
   }
 }
